@@ -95,7 +95,7 @@ class Filter
         if (! self::$instance instanceof WordPressFilter) {
             if (class_exists(\Pollora\Support\Facades\Filter::class)) {
                 trigger_error(
-                    'Using Pollora\Hook\Filter directly is not recommended when the Pollora framework is available. '
+                    'Using '.self::class.' directly is not recommended when the Pollora framework is available. '
                     .'Use the Pollora\Support\Facades\Filter facade instead for DI container support.',
                     E_USER_NOTICE
                 );

@@ -94,7 +94,7 @@ class Action
         if (! self::$instance instanceof WordPressAction) {
             if (class_exists(\Pollora\Support\Facades\Action::class)) {
                 trigger_error(
-                    'Using Pollora\Hook\Action directly is not recommended when the Pollora framework is available. '
+                    'Using '.self::class.' directly is not recommended when the Pollora framework is available. '
                     .'Use the Pollora\Support\Facades\Action facade instead for DI container support.',
                     E_USER_NOTICE
                 );
